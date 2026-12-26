@@ -1,0 +1,10 @@
+{
+ "name": "ubp-karawang/ubp-seat",
+  "description": "Sistem booking kursi kelas UBP Karawang (PHP OOP)",
+  "type": "project",
+  "require": { "php": ">=8.0" },
+  "autoload": {
+    "psr-4": { "Core\\": "Core/", "Models\\": "Models/" },
+    "files": ["includes/functions.php"]
+  }
+}
